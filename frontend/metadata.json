@@ -1,0 +1,6 @@
+{
+  "name": "Stayhe",
+  "description": "Fresh healthy food ordering and organic grocery storefront with curated meal bowls, cold-pressed drinks, and whole-food pantry staples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
