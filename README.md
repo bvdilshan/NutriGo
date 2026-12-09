@@ -1,0 +1,1 @@
+> **Note:** Earlier commit history was lost due to an accidental local Git re-initialization (`git init`) and force-push mistake while setting up the repository. All current source code and features are intact.
